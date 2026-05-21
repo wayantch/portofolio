@@ -25,6 +25,7 @@ export interface ProjectItem {
   dataAlt: string;
   isLarge?: boolean;
   actionText?: string;
+  actionLink?: string;
   description?: string;
 }
 
