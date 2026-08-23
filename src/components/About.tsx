@@ -90,15 +90,16 @@ export const About: React.FC = () => {
         <div className="space-y-md">
           <h2 className="font-headline-md text-headline-md text-dark-olive ">
             <span className="bg-[#dde8ab] ">
-              Mengembangkan solusi web dengan struktur yang jelas dan efisien.
+              Antusias mengulik dunia IT dan software engineering setiap hari.
             </span>
           </h2>
 
           <p className="font-body-lg text-body-lg text-dark-olive pt-4">
             <span className="">
-              Saya adalah web developer yang terbiasa bekerja dengan React dan
-              arsitektur berbasis komponen. Fokus saya adalah membangun aplikasi
-              yang maintainable, scalable, dan memiliki alur yang terorganisir
+              Saya senang mendalami React dan arsitektur berbasis komponen,
+              serta terus penasaran mempelajari hal baru di dunia software
+              engineering. Fokus saya adalah membangun aplikasi yang
+              maintainable, scalable, dan memiliki alur yang terorganisir
               dengan baik. Saya percaya bahwa kode yang rapi dan struktur yang
               solid adalah fondasi dari produk digital yang kuat.
             </span>

@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { NAV_LINKS } from '../constants/portfolioData';
+import React, { useState, useEffect } from "react";
+import { NAV_LINKS } from "../constants/portfolioData";
 
 export const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -34,30 +34,48 @@ export const Navbar: React.FC = () => {
       setLastScrollY(currentScrollY);
     };
 
-    window.addEventListener('scroll', handleScroll, { passive: true });
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => {
-      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener("scroll", handleScroll);
     };
   }, [lastScrollY]);
 
   return (
     <nav
       className={`fixed top-4 left-0 right-0 z-50 w-full px-margin-mobile md:px-margin-desktop transition-all duration-300 transform ${
-        isVisible ? 'translate-y-0' : '-translate-y-[180%]'
+        isVisible ? "translate-y-0" : "-translate-y-[180%]"
       }`}
     >
       {/* Floating Rounded Glass Container */}
       <div
         className={`mx-auto max-w-7xl w-full flex justify-between items-center py-4 px-6 md:px-10 rounded-full transition-all duration-300 relative ${
           isScrolled
-            ? 'glass shadow-md matcha-glow border border-primary/20'
-            : 'glass shadow-sm border border-primary/10'
+            ? "glass shadow-md matcha-glow border border-primary/20"
+            : "glass shadow-sm border border-primary/10"
         }`}
       >
+        {/* Decorative background wave pattern, same style as the Hero section waves */}
+        {/* <div className="absolute inset-0 rounded-full overflow-hidden -z-10 pointer-events-none select-none">
+          <svg
+            className="absolute bottom-0 left-0 w-full h-full"
+            viewBox="0 0 1200 120"
+            preserveAspectRatio="none"
+          >
+            <path
+              d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C26.9,8.75,57.05,18.3,90.13,26.11,146,39.3,203.48,51.21,261.1,55.19A343.32,343.32,0,0,0,321.39,56.44Z"
+              className="fill-gray-100 dark:fill-gray-800/10"
+            />
+            <path
+              d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A342.2,342.2,0,0,1,0,37.38V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z"
+              className="fill-gray-200/40 dark:fill-gray-700/6"
+            />
+          </svg>
+        </div> */}
+
         <div className="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary-fixed-dim">
           Wynnsea
         </div>
-        
+
         {/* Desktop Navigation */}
         <div className="hidden md:flex items-center gap-md">
           {NAV_LINKS.map((link) => (
@@ -85,7 +103,9 @@ export const Navbar: React.FC = () => {
           onClick={() => setIsOpen(!isOpen)}
           aria-label="Toggle navigation menu"
         >
-          <span className="material-symbols-outlined">{isOpen ? 'close' : 'menu'}</span>
+          <span className="material-symbols-outlined">
+            {isOpen ? "close" : "menu"}
+          </span>
         </button>
 
         {/* Mobile Drawer (Nested to stay rounded and aligned inside the floating box) */}

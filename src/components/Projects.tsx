@@ -16,7 +16,7 @@ export const Projects: React.FC = () => {
       if (!ticking) {
         window.requestAnimationFrame(() => {
           const scrollY = window.scrollY;
-          const isDesktop = window.innerWidth >= 768;
+          const isDesktop = window.innerWidth >= 1024;
 
           if (isDesktop) {
             // Highly pronounced parallax speed translations for distinct visual separation
@@ -126,16 +126,16 @@ export const Projects: React.FC = () => {
       </h2>
 
       {/* Abstract Staggered Grid-less Flow Container */}
-      <div className="flex flex-col gap-y-20 md:gap-y-0 relative w-full overflow-visible">
+      <div className="flex flex-col gap-y-20 lg:gap-y-0 relative w-full overflow-visible">
         {/* Project 1: Sistem Penggajian Ayumi (Staggered Left, Large Leaf-Curve Card) */}
         <div
           ref={card1Ref}
-          className="w-full md:w-[62%] mr-auto z-10 relative pb-12"
+          className="w-full lg:w-[62%] mr-auto z-10 relative pb-12"
           style={{ transition: "transform 0.4s cubic-bezier(0.16, 1, 0.3, 1)" }}
         >
           <div className="relative group">
             {/* Image Wrapper */}
-            <div className="h-[350px] md:h-[520px] rounded-[80px_24px_80px_24px] overflow-hidden border border-primary/10 shadow-md transition-all duration-500 relative">
+            <div className="h-[350px] lg:h-[520px] rounded-[80px_24px_80px_24px] overflow-hidden border border-primary/10 shadow-md transition-all duration-500 relative">
               <img
                 alt={PROJECTS[0].alt}
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -146,7 +146,7 @@ export const Projects: React.FC = () => {
             </div>
 
             {/* Pop-out Explanation Box */}
-            <div className="absolute bottom-[-32px] left-6 md:left-12 right-6 md:right-auto md:max-w-[85%] z-20">
+            <div className="absolute bottom-[-32px] left-6 lg:left-12 right-6 lg:right-auto lg:max-w-[85%] z-20">
               <div className="glass bg-white/95 backdrop-blur-md p-6 md:p-8 rounded-2xl border border-white/40 shadow-xl matcha-glow transition-transform duration-300 group-hover:-translate-y-1">
                 <span className="font-label-md text-label-md  mb-2 tracking-widest uppercase block">
                   {PROJECTS[0].category}
@@ -170,12 +170,12 @@ export const Projects: React.FC = () => {
         {/* Project 2: Ringgit Catering (Staggered Right, Smaller Overlapping Card) */}
         <div
           ref={card2Ref}
-          className="w-full md:w-[48%] ml-auto md:-mt-[120px] z-20 relative md:pr-8 pb-12"
+          className="w-full lg:w-[48%] ml-auto lg:-mt-[120px] z-20 relative lg:pr-8 pb-12"
           style={{ transition: "transform 0.4s cubic-bezier(0.16, 1, 0.3, 1)" }}
         >
           <div className="relative group">
             {/* Image Wrapper */}
-            <div className="h-[300px] md:h-[460px] rounded-[24px_80px_24px_80px] overflow-hidden border border-primary/10 shadow-md transition-all duration-500 relative">
+            <div className="h-[300px] lg:h-[460px] rounded-[24px_80px_24px_80px] overflow-hidden border border-primary/10 shadow-md transition-all duration-500 relative">
               <img
                 alt={PROJECTS[1].alt}
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -186,7 +186,7 @@ export const Projects: React.FC = () => {
             </div>
 
             {/* Pop-out Explanation Box */}
-            <div className="absolute bottom-[-32px] left-4 md:left-6 right-4 md:right-auto md:max-w-[90%] z-20">
+            <div className="absolute bottom-[-32px] left-4 lg:left-6 right-4 lg:right-auto lg:max-w-[90%] z-20">
               <div className="glass bg-white/95 backdrop-blur-md p-6 rounded-2xl border border-white/40 shadow-xl matcha-glow transition-transform duration-300 group-hover:-translate-y-1">
                 <span className="font-label-md text-label-md  mb-2 tracking-widest uppercase block">
                   {PROJECTS[1].category}
@@ -210,12 +210,12 @@ export const Projects: React.FC = () => {
         {/* Project 3: Echo Green Solutions (Staggered Left-Center, Medium Card) */}
         <div
           ref={card3Ref}
-          className="w-full md:w-[56%] mr-auto ml-0 md:ml-[8%] md:-mt-64 z-10 relative pb-12"
+          className="w-full lg:w-[56%] mr-auto ml-0 lg:ml-[8%] lg:-mt-64 z-10 relative pb-12"
           style={{ transition: "transform 0.4s cubic-bezier(0.16, 1, 0.3, 1)" }}
         >
           <div className="relative group">
             {/* Image Wrapper */}
-            <div className="h-[320px] md:h-[480px] rounded-[80px_24px_80px_24px] overflow-hidden border border-primary/10 shadow-md transition-all duration-500 relative">
+            <div className="h-[320px] lg:h-[480px] rounded-[80px_24px_80px_24px] overflow-hidden border border-primary/10 shadow-md transition-all duration-500 relative">
               <img
                 alt={PROJECTS[2].alt}
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -226,7 +226,7 @@ export const Projects: React.FC = () => {
             </div>
 
             {/* Pop-out Explanation Box */}
-            <div className="absolute bottom-[-32px] left-6 md:left-12 right-6 md:right-auto md:max-w-[85%] z-20">
+            <div className="absolute bottom-[-32px] left-6 lg:left-12 right-6 lg:right-auto lg:max-w-[85%] z-20">
               <div className="glass bg-white/95 backdrop-blur-md p-6 md:p-8 rounded-2xl border border-white/40 shadow-xl matcha-glow transition-transform duration-300 group-hover:-translate-y-1">
                 <span className="font-label-md text-label-md mb-2 tracking-widest uppercase block">
                   {PROJECTS[2].category}

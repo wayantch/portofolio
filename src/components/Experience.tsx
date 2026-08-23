@@ -66,7 +66,7 @@ export const Experience: React.FC = () => {
   return (
     <section ref={sectionRef} className="py-xl bg-surface-container-low/30 overflow-visible relative">
       <div className="px-margin-mobile md:px-margin-desktop max-w-3xl mx-auto">
-        <h2 className="font-headline-md text-headline-md text-dark-olive mb-lg text-center">Perjalanan Karir</h2>
+        <h2 className="font-headline-md text-headline-md text-dark-olive mb-lg text-center">Perjalanan Belajar</h2>
         
         <div className="relative space-y-lg">
           {/* Dynamic Scroll-filled Timeline Connector Bar */}

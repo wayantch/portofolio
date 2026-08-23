@@ -68,6 +68,20 @@
   animation: float-delayed 11s ease-in-out infinite;
 }
 
+/* Running Text (Marquee) Animation */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 22s linear infinite;
+}
+
 /* Keychain Swinging Animation */
 @keyframes swing {
   0%, 100% {

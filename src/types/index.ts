@@ -37,3 +37,24 @@ export interface ExperienceItem {
   description: string;
   alignLeft?: boolean;
 }
+
+export interface ServiceItem {
+  icon: string;
+  title: string;
+  description: string;
+}
+
+export interface EducationItem {
+  period: string;
+  institution: string;
+  program: string;
+  description: string;
+  image?: string;
+}
+
+export interface CertificationItem {
+  name: string;
+  issuer: string;
+  year: string;
+  image?: string;
+}

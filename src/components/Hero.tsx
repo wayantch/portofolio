@@ -55,7 +55,7 @@ export const Hero: React.FC = () => {
       {/* Left-Center Grid Accent */}
       <div
         ref={gridRef}
-        className="absolute left-4 top-1/2 -translate-y-1/2 md:left-96 rotate-12 z-0 pointer-events-none select-none hidden md:block transition-transform duration-300 ease-out"
+        className="absolute left-4 top-1/2 -translate-y-1/2 lg:left-96 rotate-12 z-0 pointer-events-none select-none hidden lg:block transition-transform duration-300 ease-out"
         style={{ mixBlendMode: "multiply" }}
       >
         <div className="grid grid-cols-3 gap-2 opacity-35">
@@ -73,7 +73,7 @@ export const Hero: React.FC = () => {
       {/* Right-Center Grid Accent */}
       <div
         ref={gridRef}
-        className="absolute right-4 top-64 -translate-y-1/2 md:right-96 rotate-12 z-0 pointer-events-none select-none hidden md:block transition-transform duration-300 ease-out"
+        className="absolute right-4 top-64 -translate-y-1/2 lg:right-96 rotate-12 z-0 pointer-events-none select-none hidden lg:block transition-transform duration-300 ease-out"
         style={{ mixBlendMode: "multiply" }}
       >
         <div className="grid grid-cols-3 gap-2 opacity-35">
@@ -159,7 +159,7 @@ export const Hero: React.FC = () => {
         {/* Available for Work Badge */}
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass text-primary font-label-md text-label-md mb-8 border border-primary/20">
           <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-          Siap Bekerja
+          IT & Software Enthusiast
         </div>
 
         {/* Larger Name Typography with Subtly Floating Staggered Letters (Split into Two Lines) */}
@@ -217,11 +217,13 @@ export const Hero: React.FC = () => {
           </span>
         </h1>
 
-        {/* Subtitle */}
+        <div className="flex gap-5 items-center justify-center w-full mx-auto mb-4">
+          <div className="w-20 h-1 bg-linear-to-r from-transparent to-primary [clip-path:polygon(0%_50%,200%_0%,100%_100%)]"></div>
+          <div className="w-2 h-2 bg-primary rounded-full animate-pulse"></div>
+          <div className="w-20 h-1 bg-linear-to-r from-primary to-transparent [clip-path:polygon(0%_0%,100%_50%,0%_100%)]"></div>
+        </div>
         <p className="font-headline-sm text-headline-sm text-secondary mb-4 flex flex-wrap justify-center gap-x-4">
-          <span>Pengembang Web</span>
-          <span className="text-outline-variant">•</span>
-          <span>Junior Web Developer</span>
+          <span>Software Engineering Enthusiast</span>
         </p>
       </div>
 

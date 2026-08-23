@@ -21,12 +21,12 @@ export const Contact: React.FC = () => {
 
         {/* Title */}
         <h2 className="font-headline-lg text-4xl sm:text-5xl md:text-6xl text-dark-olive mb-6 tracking-tight leading-tight max-w-2xl mx-auto">
-          Mari bangun sesuatu.
+          Mari terhubung.
         </h2>
-        
+
         {/* Subtitle / Copy */}
         <p className="font-body-lg text-body-lg text-secondary mb-lg max-w-[600px] mx-auto">
-          Mari ciptakan pengalaman digital yang selaras dengan nilai utama merek Anda. Tersedia untuk kerja lepas (freelance) dan kolaborasi aktif.
+          Saya senang bertukar pikiran seputar web development, software engineering, atau sekadar ngobrol soal teknologi terbaru. Jangan ragu untuk menyapa.
         </p>
         
         {/* Polished Button Group - Single prominent CTA button "Lihat Resume" */}
@@ -45,7 +45,7 @@ export const Contact: React.FC = () => {
         {/* Dynamic Responsiveness/Trust Factor detail */}
         <div className="mt-8 flex items-center justify-center gap-2 text-secondary/70 font-label-md text-label-md">
           <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
-          <span>Tersedia untuk proyek baru</span>
+          <span>Terbuka untuk diskusi seputar teknologi</span>
         </div>
       </div>
     </section>
