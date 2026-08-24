@@ -67,6 +67,8 @@ export const About: React.FC = () => {
               className="w-full h-[500px] object-cover rounded-[24px] "
               data-alt="A professional portrait of a young male creative with a serene expression, set against a soft beige and matcha green textured background. The lighting is soft and directional, creating a gentle depth and premium editorial feel. The aesthetic is clean, minimal, and aligns with the wellness-focused organic visual style of the brand."
               src="/pp.jpeg"
+              loading="lazy"
+              decoding="async"
             />
           </div>
 

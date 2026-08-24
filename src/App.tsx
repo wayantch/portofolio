@@ -11,6 +11,7 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 import CursorTrail from './components/CursorTrail';
 import ChatWidget from './components/ChatWidget';
+import IntroScreen from './components/IntroScreen';
 
 const App: React.FC = () => {
   const [isSpeedDialOpen, setIsSpeedDialOpen] = useState(false);
@@ -50,6 +51,7 @@ const App: React.FC = () => {
 
   return (
     <>
+      <IntroScreen />
       <CursorTrail />
       <Navbar />
       <main>

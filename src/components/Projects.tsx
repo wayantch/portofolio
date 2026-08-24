@@ -141,6 +141,8 @@ export const Projects: React.FC = () => {
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 data-alt={PROJECTS[0].dataAlt}
                 src={PROJECTS[0].image}
+                loading="lazy"
+                decoding="async"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-dark-olive/20 to-transparent"></div>
             </div>
@@ -181,6 +183,8 @@ export const Projects: React.FC = () => {
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 data-alt={PROJECTS[1].dataAlt}
                 src={PROJECTS[1].image}
+                loading="lazy"
+                decoding="async"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-dark-olive/20 to-transparent"></div>
             </div>
@@ -221,6 +225,8 @@ export const Projects: React.FC = () => {
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 data-alt={PROJECTS[2].dataAlt}
                 src={PROJECTS[2].image}
+                loading="lazy"
+                decoding="async"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-dark-olive/20 to-transparent"></div>
             </div>
