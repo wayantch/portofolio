@@ -92,7 +92,7 @@ export const About: React.FC = () => {
         <div className="space-y-md">
           <h2 className="font-headline-md text-headline-md text-dark-olive ">
             <span className="bg-[#dde8ab] ">
-              Antusias mengulik dunia IT dan software engineering setiap hari.
+              Antusias mengulik dunia IT, software engineering, dan data center setiap hari.
             </span>
           </h2>
 
@@ -100,10 +100,11 @@ export const About: React.FC = () => {
             <span className="">
               Saya senang mendalami React dan arsitektur berbasis komponen,
               serta terus penasaran mempelajari hal baru di dunia software
-              engineering. Fokus saya adalah membangun aplikasi yang
-              maintainable, scalable, dan memiliki alur yang terorganisir
-              dengan baik. Saya percaya bahwa kode yang rapi dan struktur yang
-              solid adalah fondasi dari produk digital yang kuat.
+              engineering. Di sisi lain, saya juga mendalami dunia data
+              center — mulai dari commissioning kelistrikan, Integrated
+              Systems Test (IST), hingga monitoring sistem pendinginan.
+              Saya percaya bahwa kode yang rapi dan infrastruktur yang solid
+              sama-sama menjadi fondasi dari sistem digital yang kuat.
             </span>
           </p>
 

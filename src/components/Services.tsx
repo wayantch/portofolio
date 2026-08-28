@@ -1,7 +1,16 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { SERVICES } from '../constants/portfolioData';
+import type { ServiceCategory } from '../types';
+
+const TABS: { key: ServiceCategory; label: string; icon: string }[] = [
+  { key: 'it', label: 'IT', icon: 'code' },
+  { key: 'datacenter', label: 'Data Center', icon: 'dns' },
+];
 
 export const Services: React.FC = () => {
+  const [activeTab, setActiveTab] = useState<ServiceCategory>('it');
+  const filteredServices = SERVICES.filter((service) => service.category === activeTab);
+
   return (
     <section
       className="py-xl px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto"
@@ -11,13 +20,34 @@ export const Services: React.FC = () => {
         <h2 className="font-headline-md text-headline-md text-dark-olive mb-4">
           Fokus & Minat
         </h2>
-        <p className="font-body-md text-body-md text-secondary max-w-2xl mx-auto">
-          Bidang-bidang di dunia software engineering yang paling saya minati dan terus saya dalami.
+        <p className="font-body-md text-body-md text-secondary max-w-2xl mx-auto mb-6">
+          Dua sudut pandang yang saya jalani: dunia IT/Software Engineering dan Data Center. Pilih salah satu untuk melihat fokusnya.
         </p>
+
+        {/* Toggle IT / Data Center */}
+        <div className="inline-flex glass p-1.5 rounded-full border border-primary/10 gap-1">
+          {TABS.map((tab) => (
+            <button
+              key={tab.key}
+              type="button"
+              onClick={() => setActiveTab(tab.key)}
+              className={`flex items-center gap-1.5 px-5 py-2 rounded-full font-label-md text-label-md transition-all duration-300 cursor-pointer ${
+                activeTab === tab.key
+                  ? 'bg-primary text-white shadow-md'
+                  : 'text-secondary hover:bg-white/50'
+              }`}
+            >
+              <span className="material-symbols-outlined text-[18px]">
+                {tab.icon}
+              </span>
+              {tab.label}
+            </button>
+          ))}
+        </div>
       </div>
 
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-md">
-        {SERVICES.map((service) => (
+        {filteredServices.map((service) => (
           <div
             key={service.title}
             className="glass p-md rounded-2xl relative overflow-hidden group matcha-glow border border-primary/10"

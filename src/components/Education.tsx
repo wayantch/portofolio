@@ -187,8 +187,25 @@ export const Education: React.FC = () => {
                   alt={activeCert.cert.name}
                   className="w-full h-full object-cover"
                 />
+              ) : activeCert.cert.file ? (
+                <div className="flex-1 relative bg-surface-container-low">
+                  <iframe
+                    src={activeCert.cert.file}
+                    title={activeCert.cert.name}
+                    className="w-full h-full border-0"
+                  />
+                  <a
+                    href={activeCert.cert.file}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    className="absolute bottom-3 right-3 flex items-center gap-1.5 bg-white/90 hover:bg-white text-primary font-label-md text-label-md px-3 py-1.5 rounded-full shadow-md transition-colors"
+                  >
+                    <span className="material-symbols-outlined text-base">open_in_new</span>
+                    Buka PDF
+                  </a>
+                </div>
               ) : (
-                // TODO: isi `image` di CERTIFICATIONS (portfolioData.ts) untuk menampilkan sertifikat asli
                 <div className="flex-1 bg-surface-container-low flex flex-col items-center justify-center gap-3 p-6 text-center">
                   <span className="material-symbols-outlined text-5xl text-primary/30">
                     image

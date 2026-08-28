@@ -38,10 +38,13 @@ export interface ExperienceItem {
   alignLeft?: boolean;
 }
 
+export type ServiceCategory = 'it' | 'datacenter';
+
 export interface ServiceItem {
   icon: string;
   title: string;
   description: string;
+  category: ServiceCategory;
 }
 
 export interface EducationItem {
@@ -57,4 +60,5 @@ export interface CertificationItem {
   issuer: string;
   year: string;
   image?: string;
+  file?: string;
 }

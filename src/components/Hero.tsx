@@ -159,7 +159,7 @@ export const Hero: React.FC = () => {
         {/* Available for Work Badge */}
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass text-primary font-label-md text-label-md mb-8 border border-primary/20">
           <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-          IT & Software Enthusiast
+          Data Center & IT Enthusiast
         </div>
 
         {/* Larger Name Typography with Subtly Floating Staggered Letters (Split into Two Lines) */}
@@ -223,7 +223,7 @@ export const Hero: React.FC = () => {
           <div className="w-20 h-1 bg-linear-to-r from-primary to-transparent [clip-path:polygon(0%_0%,100%_50%,0%_100%)]"></div>
         </div>
         <p className="font-headline-sm text-headline-sm text-secondary mb-4 flex flex-wrap justify-center gap-x-4">
-          <span>Software Engineering Enthusiast</span>
+          <span>Junior Software Engineer • Data Center Enthusiast</span>
         </p>
       </div>
 

@@ -29,6 +29,10 @@ export default defineConfig({
         // Precache the built app shell so repeat visits load straight from
         // the browser cache instead of re-downloading/re-rendering everything.
         globPatterns: ['**/*.{js,css,html,svg,png,jpg,jpeg,woff2}'],
+        // Certificate PDFs are loaded inside an <iframe>, which counts as a
+        // navigation request — without this, the SPA navigate-fallback below
+        // would intercept it and serve index.html instead of the PDF.
+        navigateFallbackDenylist: [/^\/sertifikasi\//],
         runtimeCaching: [
           {
             urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
